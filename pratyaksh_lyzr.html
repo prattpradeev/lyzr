@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pratyaksh Singh — Lyzr AI Application</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+  body{background:#f5f5f3;min-height:100vh;padding:2rem 1rem}
+  .wrap{max-width:620px;margin:0 auto}
+  .header{border-radius:12px;padding:1.25rem;margin-bottom:.75rem;background:#EEEDFE;border:1px solid #AFA9EC}
+  .avatar{width:40px;height:40px;border-radius:50%;background:#534AB7;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;color:#EEEDFE;flex-shrink:0}
+  .hrow{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+  .hname{font-size:18px;font-weight:500;color:#26215C}
+  .hsub{font-size:12px;color:#534AB7}
+  .htag{display:inline-block;font-size:11px;padding:3px 10px;border-radius:20px;background:#534AB7;color:#EEEDFE;font-weight:500}
+  .section{border-radius:12px;padding:1rem 1.1rem;margin-bottom:.75rem;border:1px solid #e5e5e5;background:#fff}
+  .slabel{font-size:10px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;margin-bottom:10px;color:#999}
+  .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .met{border-radius:8px;padding:10px;text-align:center}
+  .met-val{font-size:20px;font-weight:500}
+  .met-lbl{font-size:10px;margin-top:2px}
+  .m1{background:#E1F5EE}.m1 .met-val{color:#085041}.m1 .met-lbl{color:#0F6E56}
+  .m2{background:#FAEEDA}.m2 .met-val{color:#633806}.m2 .met-lbl{color:#854F0B}
+  .m3{background:#FBEAF0}.m3 .met-val{color:#72243E}.m3 .met-lbl{color:#993556}
+  .fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .fc{border-radius:8px;padding:10px 12px;border:1px solid transparent}
+  .fc-title{font-size:12px;font-weight:500;margin-bottom:3px}
+  .fc-desc{font-size:11px;line-height:1.5}
+  .fa{background:#E1F5EE;border-color:#5DCAA5}.fa .fc-title{color:#085041}.fa .fc-desc{color:#0F6E56}
+  .fb{background:#FAEEDA;border-color:#EF9F27}.fb .fc-title{color:#633806}.fb .fc-desc{color:#854F0B}
+  .fc2{background:#EEEDFE;border-color:#AFA9EC}.fc2 .fc-title{color:#26215C}.fc2 .fc-desc{color:#534AB7}
+  .fd{background:#FBEAF0;border-color:#ED93B1}.fd .fc-title{color:#72243E}.fd .fc-desc{color:#993556}
+  .tl{display:flex;flex-direction:column;gap:8px}
+  .tli{display:flex;gap:10px;align-items:flex-start}
+  .dot{width:7px;height:7px;border-radius:50%;margin-top:4px;flex-shrink:0}
+  .dot-now{background:#534AB7}.dot-past{background:#ccc}
+  .tl-r{font-size:12px;font-weight:500;color:#111}
+  .tl-c{font-size:11px;color:#888}
+  .chips{display:flex;flex-wrap:wrap;gap:5px}
+  .chip{font-size:11px;padding:3px 9px;border-radius:20px;border:1px solid #e5e5e5;color:#666;background:#fff}
+  .chip-hi{border-color:#AFA9EC;background:#EEEDFE;color:#3C3489}
+  .cta{display:flex;gap:8px;margin-top:.75rem}
+  .btn-cal{flex:1;padding:10px;border-radius:8px;border:none;background:#534AB7;color:#EEEDFE;font-size:12px;font-weight:500;cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:6px}
+  .btn-wa{flex:1;padding:10px;border-radius:8px;border:none;background:#1D9E75;color:#E1F5EE;font-size:12px;font-weight:500;cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:6px}
+  .foot{font-size:11px;color:#aaa;text-align:center;margin-top:.75rem}
+  .why{font-size:12px;line-height:1.7;color:#111}
+  .why b{font-weight:500}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <div class="hrow">
+      <div class="avatar">PS</div>
+      <div>
+        <div class="hname">Pratyaksh Pradeev Singh</div>
+        <div class="hsub">BITS Pilani Goa · Bio + Mech · 2026</div>
+      </div>
+    </div>
+    <div class="htag">Applying — Junior Program Coordinator, Lyzr AI</div>
+  </div>
+
+  <div class="section">
+    <div class="slabel">Numbers</div>
+    <div class="metrics">
+      <div class="met m1"><div class="met-val">320%</div><div class="met-lbl">CVR uplift · Vyapar</div></div>
+      <div class="met m2"><div class="met-val">13x</div><div class="met-lbl">Site scale · Varaha</div></div>
+      <div class="met m3"><div class="met-val">35%</div><div class="met-lbl">Faster ops via GenAI</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="slabel">Your 4 asks — mapped</div>
+    <div class="fit-grid">
+      <div class="fc fa">
+        <div class="fc-title">3-line Slack kills meetings</div>
+        <div class="fc-desc">Reversed Vyapar's declining paid funnel. One brief, two A/B tests, no committee.</div>
+      </div>
+      <div class="fc fb">
+        <div class="fc-title">Chase VPs, keep it normal</div>
+        <div class="fc-desc">Coordinated EPFL, Cambridge + IIT chapters. 130-person event. Zero awkward emails.</div>
+      </div>
+      <div class="fc fc2">
+        <div class="fc-title">Vibe code with Claude</div>
+        <div class="fc-desc">Built GenAI monitoring on live ops. Built this page. Trains agents, doesn't just use them.</div>
+      </div>
+      <div class="fc fd">
+        <div class="fc-title">US Eastern overlap</div>
+        <div class="fc-desc">Worked remote with London eng + compliance at KYC Hub. Async by default.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="slabel">Why I'm the right person</div>
+    <div class="why">
+      You're hiring someone to run Lyzr AI's operating rhythm — OKR tracking, leadership syncs, cross-functional chasing — then train an agent to take it over.<br><br>
+      That second part is what got me.<br><br>
+      I've worked inside a founder's office at Yugaa AI — pipeline, GTM, demo scripts, first paid POCs in 4 weeks. At Varaha I run real-time field ops across 65+ sites. At Vyapar I led a 10-member team, owned the RevOps funnel and fixed it myself. At KYC Hub I wrote API specs that engineering and compliance both had to live with.<br><br>
+      I want to learn how a Series A AI company actually runs from the inside — not a case study. And I want to be the person who builds the agent that eventually makes me redundant here.<br><br>
+      <b>That last sentence is probably the best signal I can give you.</b>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="slabel">Experience</div>
+    <div class="tl">
+      <div class="tli"><div class="dot dot-now"></div><div><div class="tl-r">Growth & Strategy — Varaha ClimateAg</div><div class="tl-c">Jan 2026 – present · Gurugram</div></div></div>
+      <div class="tli"><div class="dot dot-past"></div><div><div class="tl-r">Marketing Manager — Vyapar App</div><div class="tl-c">Jul – Dec 2025 · Bangalore</div></div></div>
+      <div class="tli"><div class="dot dot-past"></div><div><div class="tl-r">Product Manager — KYC Hub</div><div class="tl-c">Dec 2024 – Apr 2025 · London (remote)</div></div></div>
+      <div class="tli"><div class="dot dot-past"></div><div><div class="tl-r">Founding Member, Founder's Office — Yugaa AI</div><div class="tl-c">Oct – Nov 2024</div></div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="slabel">Stack</div>
+    <div class="chips">
+      <span class="chip chip-hi">Claude / Replit</span>
+      <span class="chip chip-hi">n8n</span>
+      <span class="chip chip-hi">OKRs</span>
+      <span class="chip">SQL</span>
+      <span class="chip">Python</span>
+      <span class="chip">Mixpanel</span>
+      <span class="chip">Amplitude</span>
+      <span class="chip">Meta Ads</span>
+      <span class="chip">GA4</span>
+      <span class="chip">A/B Testing</span>
+      <span class="chip">Figma</span>
+      <span class="chip">Power BI</span>
+    </div>
+  </div>
+
+  <div class="cta">
+    <a class="btn-cal" href="https://calendar.google.com/calendar/r/eventedit?text=Introductory+Call+%E2%80%93+Pratyaksh+%26+Lyzr+AI&details=Introductory+call+with+Pratyaksh+Pradeev+Singh+regarding+the+Junior+Program+Coordinator+role+at+Lyzr+AI.%0AContact:+f20212808@goa.bits-pilani.ac.in+%7C+%2B91-99848-56999&add=f20212808@goa.bits-pilani.ac.in" target="_blank">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Schedule a call
+    </a>
+    <a class="btn-wa" href="https://wa.me/919984856999?text=Hi+Pratyaksh%2C+I+came+across+your+application+for+the+Lyzr+AI+role+and+wanted+to+connect." target="_blank">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Ask me anything
+    </a>
+  </div>
+
+  <div class="foot">f20212808@goa.bits-pilani.ac.in · +91-99848-56999 · Built with Claude</div>
+</div>
+</body>
+</html>
